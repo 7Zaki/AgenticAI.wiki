@@ -17,4 +17,15 @@ But someone can ask, How ChatGPT can generate Images when it is just a text gene
 The answer lies in the additional functionality (called Tools) implemented by the developers of ChatGPT that it can use to generate images.
 
 ### What type of tasks can an Agent do?
+An Agent can perform any task we implement via **Tools** to complete **Actions**.
+The design of the Tools is very important and has a great impact on the quality of your Agent. Some tasks will require very specific Tools to be crafted, while others may be solved with general purpose tools like “web_search”.
 
+_Note:_ _Actions are not the same as Tools. An Action, for instance, can involve the use of multiple Tools to complete._
+
+To summarize, an Agent is a system that uses an AI Model (typically an LLM) as its core reasoning engine, to:
+
+**Understand natural language**: Interpret and respond to human instructions in a meaningful way.
+
+**Reason and plan**: Analyze information, make decisions, and devise strategies to solve problems.
+
+**Interact with its environment**: Gather information, take actions, and observe the results of those actions.
