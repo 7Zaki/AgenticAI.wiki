@@ -82,3 +82,16 @@ This utilises the agent’s Large Language Model (LLM) capacity to analyze infor
 Think of it as the agent’s internal dialogue, where it considers the task at hand and strategizes its approach.
 The Agent’s thoughts are responsible for accessing current observations and decide what the next action(s) should be.
 Through this process, the agent can break down complex problems into smaller, more manageable steps, reflect on past experiences, and continuously adjust its plans based on new information.
+
+Here are some examples of common thoughts:
+Type of Thought: **Planning**
+Example- “I need to break this task into three steps: 1) gather data, 2) analyze trends, 3) generate report”
+
+Type of Thought: **Decision Making**
+Example- “Given the user’s budget constraints, I should recommend the mid-tier option”
+
+Type of Thought: **Memory Integration**
+Example- “The user mentioned their preference for Python earlier, so I’ll provide examples in Python”
+
+Type of Thought: **Prioritization**
+Example- “The security vulnerability should be addressed before adding new features”
