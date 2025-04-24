@@ -69,3 +69,8 @@ Let’s break down these actions together:
 In many Agent frameworks, the rules and guidelines are embedded directly into the system prompt, ensuring that every cycle adheres to a defined logic.
 In a simplified version, our system prompt may look like this:
 <img width="417" alt="agent_screenshot" src="https://github.com/user-attachments/assets/14b19918-b7a7-4534-b0d2-3a6672d68430" />
+
+We see here that in the System Message we defined :
+1. The Agent’s behavior.
+1. The Tools our Agent has access to,
+1. The Thought-Action-Observation Cycle, that we bake into the LLM instructions.
