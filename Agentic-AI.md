@@ -95,3 +95,10 @@ Here are some examples of common thoughts:
 
 1. Type of Thought: **Prioritization**    
    Example- “The security vulnerability should be addressed before adding new features”
+
+A key method is the ReAct approach, which is the concatenation of “Reasoning” (Think) with “Acting” (Act).
+ReAct is a simple prompting technique that appends “Let’s think step by step” before letting the LLM decode the next tokens.
+
+Indeed, prompting the model to think “step by step” encourages the decoding process toward next tokens that generate a plan, rather than a final solution, since the model is encouraged to decompose the problem into sub-tasks.
+
+This allows the model to consider sub-steps in more detail, which in general leads to less errors than trying to generate the final solution directly.
