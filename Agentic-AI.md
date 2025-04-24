@@ -74,3 +74,11 @@ We see here that in the System Message we defined :
 1. The Agent’s behavior.
 1. The Tools our Agent has access to,
 1. The Thought-Action-Observation Cycle, that we bake into the LLM instructions.
+
+
+### Thought: Internal Reasoning and the ReAct Approach
+Thoughts represent the Agent’s internal reasoning and planning processes to solve the task.
+This utilises the agent’s Large Language Model (LLM) capacity to analyze information when presented in its prompt.
+Think of it as the agent’s internal dialogue, where it considers the task at hand and strategizes its approach.
+The Agent’s thoughts are responsible for accessing current observations and decide what the next action(s) should be.
+Through this process, the agent can break down complex problems into smaller, more manageable steps, reflect on past experiences, and continuously adjust its plans based on new information.
