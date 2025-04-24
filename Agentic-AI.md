@@ -58,7 +58,7 @@ The underlying principle of an LLM is simple yet highly effective: its objective
 For example, while English has an estimated 600,000 words, an LLM might have a vocabulary of around 32,000 tokens (as is the case with Llama 2). Tokenization often works on sub-word units that can be combined.
 For instance, consider how the tokens “interest” and “ing” can be combined to form “interesting”, or “ed” can be appended to form “interested.”
 
-Now coming back to agents
+### Now coming back to agents
 
 Agents work in a continuous cycle of: thinking (Thought) → acting (Act) and observing (Observe).
 Let’s break down these actions together:
