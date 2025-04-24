@@ -65,3 +65,7 @@ Let’s break down these actions together:
 1. **Thought:** The LLM part of the Agent decides what the next step should be.
 1. **Action:** The agent takes an action, by calling the tools with the associated arguments.
 1. **Observation:** The model reflects on the response from the tool.
+
+In many Agent frameworks, the rules and guidelines are embedded directly into the system prompt, ensuring that every cycle adheres to a defined logic.
+In a simplified version, our system prompt may look like this:
+<img width="417" alt="agent_screenshot" src="https://github.com/user-attachments/assets/14b19918-b7a7-4534-b0d2-3a6672d68430" />
