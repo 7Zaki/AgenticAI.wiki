@@ -102,3 +102,7 @@ ReAct is a simple prompting technique that appends “Let’s think step by step
 Indeed, prompting the model to think “step by step” encourages the decoding process toward next tokens that generate a plan, rather than a final solution, since the model is encouraged to decompose the problem into sub-tasks.
 
 This allows the model to consider sub-steps in more detail, which in general leads to less errors than trying to generate the final solution directly.
+
+
+### Actions: Enabling the Agent to Engage with Its Environment
+Actions are the concrete steps an AI agent takes to interact with its environment. Whether it’s browsing the web for information or controlling a physical device, each action is a deliberate operation executed by the agent. For example, an agent assisting with customer service might retrieve customer data, offer support articles, or transfer issues to a human representative.
