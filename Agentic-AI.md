@@ -106,3 +106,13 @@ This allows the model to consider sub-steps in more detail, which in general lea
 
 ### Actions: Enabling the Agent to Engage with Its Environment
 Actions are the concrete steps an AI agent takes to interact with its environment. Whether it’s browsing the web for information or controlling a physical device, each action is a deliberate operation executed by the agent. For example, an agent assisting with customer service might retrieve customer data, offer support articles, or transfer issues to a human representative.
+
+Actions themselves can serve many purposes::
+1. Type of Action: **Information Gathering**    
+   Description- “Performing web searches, querying databases, or retrieving documents.”
+
+1. Type of Action: **Environment Interaction**    
+   Example- “Manipulating digital interfaces or controlling physical devices.”
+
+1. Type of Action: **Communication**    
+   Example- “Engaging with users via chat or collaborating with other agents.”
