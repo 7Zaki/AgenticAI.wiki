@@ -87,7 +87,7 @@ Here are some examples of common thoughts:
 1. Type of Thought: **Planning**    
    Example- “I need to break this task into three steps: 1) gather data, 2) analyze trends, 3) generate report”
 
-1. Type of Thought: **Decision Making**
+1. Type of Thought: **Decision Making** 
    Example- “Given the user’s budget constraints, I should recommend the mid-tier option”
 
 1. Type of Thought: **Memory Integration**
