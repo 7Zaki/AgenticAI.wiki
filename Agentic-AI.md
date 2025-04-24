@@ -107,7 +107,7 @@ This allows the model to consider sub-steps in more detail, which in general lea
 ### Actions: Enabling the Agent to Engage with Its Environment
 Actions are the concrete steps an AI agent takes to interact with its environment. Whether it’s browsing the web for information or controlling a physical device, each action is a deliberate operation executed by the agent. For example, an agent assisting with customer service might retrieve customer data, offer support articles, or transfer issues to a human representative.
 
-Actions themselves can serve many purposes::
+Actions themselves can serve many purposes:
 1. Type of Action: **Information Gathering**    
    Description- “Performing web searches, querying databases, or retrieving documents.”
 
@@ -123,3 +123,16 @@ In the observation phase, the agent:
 1. **Collects Feedback:** Receives data or confirmation that its action was successful (or not).
 1. **Appends Results:** Integrates the new information into its existing context, effectively updating its memory.
 1. **Adapts its Strategy:** Uses this updated context to refine subsequent thoughts and actions.
+
+This iterative incorporation of feedback ensures the agent remains dynamically aligned with its goals, constantly learning and adjusting based on real-world outcomes.
+
+These observations can take many forms, 
+1. Type of Observation: **System Feedback**    
+   Example- “Error messages, success notifications, status codes”
+
+1. Type of Observation: **Environmental Data**    
+   Example- “Sensor readings, system metrics, resource usage”
+
+1. Type of Observation: **Time-based Events**    
+   Example- “Deadlines reached, scheduled tasks completed”
+
