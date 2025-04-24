@@ -84,14 +84,14 @@ The Agent’s thoughts are responsible for accessing current observations and de
 Through this process, the agent can break down complex problems into smaller, more manageable steps, reflect on past experiences, and continuously adjust its plans based on new information.
 
 Here are some examples of common thoughts:
-Type of Thought: **Planning**
-Example- “I need to break this task into three steps: 1) gather data, 2) analyze trends, 3) generate report”
+1. Type of Thought: **Planning**
+1. Example- “I need to break this task into three steps: 1) gather data, 2) analyze trends, 3) generate report”
 
-Type of Thought: **Decision Making**
-Example- “Given the user’s budget constraints, I should recommend the mid-tier option”
+1. Type of Thought: **Decision Making**
+1. Example- “Given the user’s budget constraints, I should recommend the mid-tier option”
 
-Type of Thought: **Memory Integration**
-Example- “The user mentioned their preference for Python earlier, so I’ll provide examples in Python”
+1. Type of Thought: **Memory Integration**
+1. Example- “The user mentioned their preference for Python earlier, so I’ll provide examples in Python”
 
-Type of Thought: **Prioritization**
-Example- “The security vulnerability should be addressed before adding new features”
+1. Type of Thought: **Prioritization**
+1. Example- “The security vulnerability should be addressed before adding new features”
