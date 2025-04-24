@@ -45,9 +45,7 @@ Use Cases: Text classification, semantic search, Named Entity Recognition
 Typical Size: Millions of parameters
 
 2. Decoders
-A decoder-based Transformer focuses on generating new tokens to complete a sequence, one token at a time.
-
-Example: Llama from Meta
+A decoder-based Transformer focuses on generating new tokens to complete a sequence, one token at a time. Example: Llama from Meta
 Use Cases: Text generation, chatbots, code generation
 Typical Size: Billions (in the US sense, i.e., 10^9) of parameters
 
