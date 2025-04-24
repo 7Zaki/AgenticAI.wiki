@@ -29,3 +29,37 @@ To summarize, an Agent is a system that uses an AI Model (typically an LLM) as i
 1. **Reason and plan**: Analyze information, make decisions, and devise strategies to solve problems.
 
 1. **Interact with its environment**: Gather information, take actions, and observe the results of those actions.
+
+
+### LLMs
+An LLM is a type of AI model that excels at understanding and generating human language. They are trained on vast amounts of text data, allowing them to learn patterns, structure, and even nuance in language. These models typically consist of many millions of parameters.
+
+Most LLMs nowadays are built on the Transformer architecture—a deep learning architecture based on the “Attention” algorithm, that has gained significant interest since the release of BERT from Google in 2018.
+
+There are 3 types of transformers:
+1. Encoders
+An encoder-based Transformer takes text (or other data) as input and outputs a dense representation (or embedding) of that text.
+
+Example: BERT from Google
+Use Cases: Text classification, semantic search, Named Entity Recognition
+Typical Size: Millions of parameters
+
+2. Decoders
+A decoder-based Transformer focuses on generating new tokens to complete a sequence, one token at a time.
+
+Example: Llama from Meta
+Use Cases: Text generation, chatbots, code generation
+Typical Size: Billions (in the US sense, i.e., 10^9) of parameters
+
+3. Seq2Seq (Encoder–Decoder)
+A sequence-to-sequence Transformer combines an encoder and a decoder. The encoder first processes the input sequence into a context representation, then the decoder generates an output sequence.
+
+Example: T5, BART
+Use Cases: Translation, Summarization, Paraphrasing
+Typical Size: Millions of parameters
+
+Although Large Language Models come in various forms, LLMs are typically decoder-based models with billions of parameters.
+
+The underlying principle of an LLM is simple yet highly effective: its objective is to predict the next token, given a sequence of previous tokens. A “token” is the unit of information an LLM works with. You can think of a “token” as if it was a “word”, but for efficiency reasons LLMs don’t use whole words.
+For example, while English has an estimated 600,000 words, an LLM might have a vocabulary of around 32,000 tokens (as is the case with Llama 2). Tokenization often works on sub-word units that can be combined.
+For instance, consider how the tokens “interest” and “ing” can be combined to form “interesting”, or “ed” can be appended to form “interested.”
