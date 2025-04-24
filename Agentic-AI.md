@@ -88,10 +88,10 @@ Here are some examples of common thoughts:
    Example- “I need to break this task into three steps: 1) gather data, 2) analyze trends, 3) generate report”
 
 1. Type of Thought: **Decision Making**
-1. Example- “Given the user’s budget constraints, I should recommend the mid-tier option”
+   Example- “Given the user’s budget constraints, I should recommend the mid-tier option”
 
 1. Type of Thought: **Memory Integration**
-1. Example- “The user mentioned their preference for Python earlier, so I’ll provide examples in Python”
+   Example- “The user mentioned their preference for Python earlier, so I’ll provide examples in Python”
 
 1. Type of Thought: **Prioritization**
-1. Example- “The security vulnerability should be addressed before adding new features”
+   Example- “The security vulnerability should be addressed before adding new features”
