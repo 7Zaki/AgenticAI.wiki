@@ -57,3 +57,10 @@ Although Large Language Models come in various forms, LLMs are typically decoder
 The underlying principle of an LLM is simple yet highly effective: its objective is to predict the next token, given a sequence of previous tokens. A “token” is the unit of information an LLM works with. You can think of a “token” as if it was a “word”, but for efficiency reasons LLMs don’t use whole words.
 For example, while English has an estimated 600,000 words, an LLM might have a vocabulary of around 32,000 tokens (as is the case with Llama 2). Tokenization often works on sub-word units that can be combined.
 For instance, consider how the tokens “interest” and “ing” can be combined to form “interesting”, or “ed” can be appended to form “interested.”
+
+Now coming back to agents
+Agents work in a continuous cycle of: thinking (Thought) → acting (Act) and observing (Observe).
+Let’s break down these actions together:
+1. **Thought:** The LLM part of the Agent decides what the next step should be.
+1. **Action:** The agent takes an action, by calling the tools with the associated arguments.
+1. **Observation:** The model reflects on the response from the tool.
